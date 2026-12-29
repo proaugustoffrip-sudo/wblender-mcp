@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: wblender-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20.20.2
+      - key: MCP_PATH_KEY
+        generateValue: true
+      - key: DEVICE_SECRET
+        generateValue: true

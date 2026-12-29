@@ -1,0 +1,20 @@
+{
+  "name": "wblender-mcp-server",
+  "version": "1.2.0",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "description": "Servidor MCP experimental para Wblender, com aprovação no celular",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "express": "4.22.3",
+    "ws": "8.23.4",
+    "zod": "4.6.7"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
